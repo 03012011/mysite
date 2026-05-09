@@ -1,0 +1,38 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1{
+    color: darkblue;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+.login-form{
+    margin: 20px;
+}
+
+.login-form input{
+    display: block;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+.feedback-form{
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.feedback-form input,
+.feedback-form textarea{
+    display: block;
+    width: 300px;
+    margin: 5px 0;
+    padding: 8px;
+}
